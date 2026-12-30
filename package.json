@@ -18,7 +18,7 @@
     "@hono/aws-lambda": "^1.0.3",
     "@hono/node-server": "^2.1.13",
     "hono": "^5.0.5",
-    "node-html-parser": "^9.0.22",
+    "node-html-parser": "^9.0.23",
     "pino": "^10.4.0",
     "rss-parser": "^3.13.0"
   },
