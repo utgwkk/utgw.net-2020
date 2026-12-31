@@ -60,7 +60,7 @@ export const Home = ({ presentations }: HomeProps) => {
           </li>
         </ul>
         <hr className="mx-auto my-[20px] border-[#333]" />
-        <div>&copy; 2016-2026 UTAGAWA Kiki</div>
+        <div>&copy; 2016-2027 UTAGAWA Kiki</div>
         <div>
           <a href="https://sites.google.com/view/happy-busy/">
             <img
